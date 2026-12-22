@@ -1,0 +1,37 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.ppk
+*.tfvars
+credentials
+credentials.*
+secrets.*
+
+# Terraform generated files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Node.js dependencies and builds
+node_modules/
+**/node_modules/
+build/
+dist/
+coverage/
+
+# Logs and editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
