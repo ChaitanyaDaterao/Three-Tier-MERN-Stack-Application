@@ -19,7 +19,9 @@ pipeline {
         }
         stage('Checkout from Git') {
             steps {
-                git credentialsId: 'github-credentials', url: 'https://github.com/ChaitanyaDaterao/Three-Tier-MERN-Stack-Application.git'
+                git branch: 'main',
+                    credentialsId: 'github-credentials',
+                    url: 'https://github.com/ChaitanyaDaterao/Three-Tier-MERN-Stack-Application.git'
             }
         }
         stage('Sonarqube Analysis') {
